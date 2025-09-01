@@ -1,0 +1,26 @@
+{
+  "premium_1m": {
+    "tariff_name": "Premium",
+    "period": "1 месяц",
+    "discount": 0,
+    "price": 49
+  },
+  "premium_3m": {
+    "tariff_name": "Premium",
+    "period": "3 месяца",
+    "discount": 10,
+    "price": 132
+  },
+  "premium_6m": {
+    "tariff_name": "Premium",
+    "period": "6 месяцев",
+    "discount": 30,
+    "price": 205
+  },
+  "premium_12m": {
+    "tariff_name": "Premium",
+    "period": "12 месяцев",
+    "discount": 50,
+    "price": 294
+  }
+}
